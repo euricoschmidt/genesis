@@ -1,0 +1,13 @@
+examples/01_hash
+examples/02_stream_duplex
+examples/03_aead_seal_open
+examples/04_sym_sign
+examples/05_pq_sign
+examples/06_pki_chain
+*.o
+*.gcert
+*.gxcert
+*.pub
+*.priv
+*.sig
+*.sealed
